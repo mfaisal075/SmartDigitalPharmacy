@@ -34,7 +34,12 @@
 		<true/>
 	</dict>
 	<key>NSLocationWhenInUseUsageDescription</key>
-	<string></string>
+	<string>Smart Digital Pharmacy needs access to your location to find nearby pharmacies.</string>
+	<key>NSCameraUsageDescription</key>
+	<string>Smart Digital Pharmacy needs access to your camera to take photos of prescriptions.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Smart Digital Pharmacy needs access to your photo library to select prescription images.</string>
+
 	<key>RCTNewArchEnabled</key>
 	<true/>
 	<key>UILaunchStoryboardName</key>
